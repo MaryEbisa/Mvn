@@ -1,0 +1,10 @@
+package example;
+
+public class Greetings {
+
+	public static void main(String[] args) {
+		System.out.println("Hello");// TODO Auto-generated method stub
+
+	}
+
+}
